@@ -1,0 +1,21 @@
+# Logic: ignore dependencies
+node_modules/
+
+# Logic: ignore sensitive information
+.env
+
+# Logic: ignore logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Logic: ignore OS and IDE files
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
